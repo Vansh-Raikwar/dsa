@@ -472,4 +472,12 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Vansh-Raikwar/dsa/tree/master/0543-diameter-of-binary-tree) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Vansh-Raikwar/dsa/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Vansh-Raikwar/dsa/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
