@@ -9,7 +9,7 @@ public:
             count[s[i]-'a']++;
             count[t[i]-'a']--;
         }
-        for(int i=0;i<26;i++){
+        for(int i=0;i<sizeof(count)/sizeof(count[0]);i++){
             if(count[i]!=0){
                 return false;
             }
