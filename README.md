@@ -15,6 +15,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Vansh-Raikwar/dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0037-sudoku-solver](https://github.com/Vansh-Raikwar/dsa/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Vansh-Raikwar/dsa/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Vansh-Raikwar/dsa/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/Vansh-Raikwar/dsa/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Vansh-Raikwar/dsa/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Vansh-Raikwar/dsa/tree/master/0051-n-queens) |
@@ -255,6 +256,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/Vansh-Raikwar/dsa/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Vansh-Raikwar/dsa/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Vansh-Raikwar/dsa/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/Vansh-Raikwar/dsa/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Vansh-Raikwar/dsa/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Vansh-Raikwar/dsa/tree/master/0079-word-search) |
