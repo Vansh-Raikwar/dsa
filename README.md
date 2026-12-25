@@ -444,6 +444,7 @@
 | [0182-duplicate-emails](https://github.com/Vansh-Raikwar/dsa/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/Vansh-Raikwar/dsa/tree/master/0183-customers-who-never-order) |
 | [0196-delete-duplicate-emails](https://github.com/Vansh-Raikwar/dsa/tree/master/0196-delete-duplicate-emails) |
+| [0197-rising-temperature](https://github.com/Vansh-Raikwar/dsa/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/Vansh-Raikwar/dsa/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Vansh-Raikwar/dsa/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/Vansh-Raikwar/dsa/tree/master/0620-not-boring-movies) |
